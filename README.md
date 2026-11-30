@@ -45,11 +45,6 @@ build\EventLogORM.exe
 - Транзакція COMMIT: 5/15 → 6/16; ROLLBACK (виняток) і `return false`: стан не змінюється (6/16)
 - Без транзакції: джерело `mail-relay` лишається (1/0) — часткове збереження
 
-## GitHub
-```
-git init
-git add .
-git commit -m "Lab 8: EventLogORM"
 git branch -M main
 git remote add origin <URL вашого репозиторію>
 git push -u origin main
